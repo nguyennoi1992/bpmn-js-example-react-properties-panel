@@ -12,3 +12,10 @@ It demonstrates how to:
 ![Demo Screenshot](./resources/screenshot.png)
 
 ## Run the example
+
+
+## AI maintenance policy
+
+The agent receiving a maintenance task executes it directly within the authorized scope. Use Agy orchestration/MCP only when the user explicitly requests Agy; loading a skill or discovering an MCP tool does not authorize delegation.
+
+See the [local workspace execution rules](/u01/workspace/ubuntu-init/ai-shared/workspace-rules.md) for tool selection, verification and Git safety. Application AI provider settings remain governed by the project's runtime documentation.
