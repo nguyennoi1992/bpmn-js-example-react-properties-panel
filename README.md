@@ -18,4 +18,6 @@ It demonstrates how to:
 
 The agent receiving a maintenance task executes it directly within the authorized scope. Use Agy orchestration/MCP only when the user explicitly requests Agy; loading a skill or discovering an MCP tool does not authorize delegation.
 
+Skip OpenCodeReview (OCR) by default; run it only when the user explicitly requests OCR. Keep relevant tests and diff checks; skipping OCR is not OCR PASS.
+
 See the [local workspace execution rules](/u01/workspace/ubuntu-init/ai-shared/workspace-rules.md) for tool selection, verification and Git safety. Application AI provider settings remain governed by the project's runtime documentation.
